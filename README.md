@@ -3,7 +3,7 @@
 A full-stack web application that allows users to exchange skills with others.
 
 ## Tech Stack
-- Frontend: Next.js, React, Tailwind CSS
+- Frontend: Next.js,Tailwind CSS
 - Backend: Spring Boot, PostgreSQL
 - Auth: JWT
 
